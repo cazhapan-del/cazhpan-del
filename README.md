@@ -1,1 +1,1 @@
-# cazhpan-del
+hola, soy Chris estudiante de informatica 
